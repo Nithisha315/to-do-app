@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="task8.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>📝 To-Do App</h1>
+
+        <div class="input-box">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task"
+            >
+
+            <button id="addBtn">Add Task</button>
+
+            <button id="displayBtn">Display Tasks</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast"></div>
+
+    <!-- Delete Confirmation Popup -->
+    <div id="popup" class="popup">
+        <div class="popup-content">
+
+            <h2>Delete Task</h2>
+
+            <p>Are you sure you want to delete this task?</p>
+
+            <div class="popup-buttons">
+                <button id="yesBtn">Delete</button>
+                <button id="noBtn">Cancel</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="task8.js"></script>
+
+</body>
+</html>
